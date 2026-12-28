@@ -1,0 +1,10 @@
+CREATE TABLE IF NOT EXISTS work_items (
+  id UUID PRIMARY KEY,
+  title VARCHAR(140) NOT NULL,
+  description TEXT DEFAULT '',
+  category VARCHAR(40) NOT NULL DEFAULT 'Engineering',
+  priority VARCHAR(16) NOT NULL DEFAULT 'normal',
+  status VARCHAR(20) NOT NULL DEFAULT 'backlog',
+  created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);

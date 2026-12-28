@@ -1,0 +1,12 @@
+[
+  {
+    "id": "d593fdbf-5976-4c03-ad26-c04694e65587",
+    "title": "Audit form contrast and focus rings on mobile",
+    "description": "Verify keyboard navigation across dialogs and compact viewports.",
+    "category": "Frontend",
+    "priority": "normal",
+    "status": "backlog",
+    "createdAt": "2026-12-28T13:45:55.905Z",
+    "updatedAt": "2026-12-28T13:45:55.905Z"
+  }
+]
